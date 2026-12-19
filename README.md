@@ -1,18 +1,20 @@
 # ClonoPhase
 
-ClonoPhase compares genomic dosage, allelic balance, and transcription in clonal populations. Version `0.1.0.dev2` is a documentation release of the author code. The author is Lilya Hovhannisyan, Armenian Bioinformatics Institute. The license is the MIT License. The source repository is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. Tag `v0.1.0.dev1` remains the first public GitHub prerelease. This version corrects that publication status. The distribution name on PyPI is `clonophase`.
+ClonoPhase measures how genomic dosage, allelic imbalance, and transcription differ inside single-cell clonal populations. The regional DNA–RNA analysis compares an earlier sample with a later sample in fixed genomic windows. It estimates the change in squared allelic imbalance, the corresponding RNA contrast, and their gap. Clone summaries use a supplied cell partition when that partition is unique. Lost coverage stays missing. Thresholds, seeds, and window boundaries are fixed in the source. `docs/REPRODUCTION.md` lists the public inputs and the commands that repeat a run.
+
+Version `0.1.0.dev3` is a metadata release of the author code. It does not change an estimator, a threshold, or an archived number. The author is Lilya Hovhannisyan, Armenian Bioinformatics Institute. The license is the MIT License. The source repository is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. The distribution name on PyPI is `clonophase`.
+
+Cite the software with the Zenodo concept DOI [10.5281/zenodo.25417843](https://doi.org/10.5281/zenodo.25417843). The version DOI [10.5281/zenodo.25417844](https://doi.org/10.5281/zenodo.25417844) identifies release `0.1.0.dev2`. Tags `v0.1.0.dev1` and `v0.1.0.dev2` remain in place.
 
 The distribution installs two importable packages. Their versions answer different questions.
 
 | Name | Version in this release | Role |
 | --- | --- | --- |
-| `clonophase` | `0.1.0.dev2` | Distribution version. Reconstruction of historical V1 and V2 and the proposed V3 model. |
-| `clonophase.SPEC_VERSION` | `0.1.2` | Mathematical specification. Unchanged by this packaging release. |
+| `clonophase` | `0.1.0.dev3` | Distribution version. Regional comparisons of dosage, allelic imbalance, and transcription. |
+| `clonophase.SPEC_VERSION` | `0.1.2` | Mathematical specification. Unchanged by this metadata release. |
 | `clonophase_revision` | `0.2.0` | Internal label of the regional DNA–RNA estimator. Not a second public version number. |
 
-ClonoPhase is not a demonstrated superior copy-number caller. It does not wrap the 2024 XClone program. The fully free historical V2 model, `v2_printed`, is specified in `SPEC.md` and is not implemented.
-
-A list of implemented functions and known limits is in `docs/IMPLEMENTED.md`. How to repeat the manuscript calculations from public data is in `docs/REPRODUCTION.md`.
+ClonoPhase is not a demonstrated superior copy-number caller, and it is not a clinical caller. It does not wrap the 2024 XClone program. The specification of the fitted models remains in `SPEC.md`. Implemented functions and known limits are in `docs/IMPLEMENTED.md`.
 
 ## Install
 
@@ -21,7 +23,7 @@ The reference path is CPU NumPy float64. No GPU is required. The install does no
 From PyPI, this developmental release needs the pre-release flag:
 
 ```bash
-python -m pip install --pre clonophase==0.1.0.dev2
+python -m pip install --pre clonophase==0.1.0.dev3
 ```
 
 From a checkout of the repository:
@@ -40,7 +42,7 @@ The file `clonophase_revision/pyproject.toml` records an earlier target environm
 python -m pytest
 ```
 
-The suite checks the specification problems for V1, V2, and V3, the regional interval and gate rules, the synthetic regional example, and the absence of machine-specific paths in the installable sources. It does not download data.
+The suite checks the problems in `SPEC.md`, the regional interval and gate rules, the synthetic regional example, and the absence of machine-specific paths in the installable sources. It does not download data.
 
 `python -m clonophase.example_11_3` runs specification section 11.3 from seed 0 and prints JSON. The installed command is `clonophase-11-3`.
 
@@ -139,7 +141,7 @@ The runner reads inputs and writes tables. It does not copy patient matrices int
 
 ## Citation
 
-See `CITATION.cff`. A paper DOI is not assigned. Do not invent one.
+Cite the software with the Zenodo concept DOI [10.5281/zenodo.25417843](https://doi.org/10.5281/zenodo.25417843). The version DOI [10.5281/zenodo.25417844](https://doi.org/10.5281/zenodo.25417844) identifies release `0.1.0.dev2` and does not name this metadata release. A peer-reviewed paper DOI is not assigned. Machine-readable fields are in `CITATION.cff`.
 
 ## License
 

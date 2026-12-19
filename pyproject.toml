@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clonophase"
-version = "0.1.0.dev2"
-description = "Regional DNA–RNA clonal comparisons and a reconstruction of the historical V1, V2, and proposed V3 models."
+version = "0.1.0.dev3"
+description = "Quantitative analysis of genomic dosage, allelic imbalance, and transcriptional divergence in single-cell clonal populations."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -39,6 +39,7 @@ Homepage = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
 Repository = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
 Changelog = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase/blob/main/CHANGELOG.md"
 PyPI = "https://pypi.org/project/clonophase/"
+Zenodo = "https://doi.org/10.5281/zenodo.25417843"
 
 [project.scripts]
 clonophase-11-3 = "clonophase.example_11_3:main"

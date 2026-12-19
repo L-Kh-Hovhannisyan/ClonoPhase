@@ -1,6 +1,10 @@
 # Release readiness
 
-## Current status (`0.1.0.dev2`)
+## Current status (`0.1.0.dev3`)
+
+Metadata only. Distribution `0.1.0.dev3` changes the package summary, the README introduction, and the citation text. Specification `0.1.2` and the runner label `0.2.0` are unchanged. No threshold or archived result was edited. Tag `v0.1.0.dev1` still points at `82df6a0`, and tag `v0.1.0.dev2` still points at `2a10fea`. Zenodo concept DOI: [10.5281/zenodo.25417843](https://doi.org/10.5281/zenodo.25417843). Zenodo version DOI [10.5281/zenodo.25417844](https://doi.org/10.5281/zenodo.25417844) identifies `0.1.0.dev2`.
+
+## Status recorded for `0.1.0.dev2`
 
 The review below was written before tag `v0.1.0.dev1`. That tag still points at commit `82df6a0c00b523d2bd8d7ccc8f029adae28146d7`. The repository is public: <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. The first prerelease is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase/releases/tag/v0.1.0.dev1>. GitHub Actions run [50486559976](https://github.com/L-Kh-Hovhannisyan/ClonoPhase/actions/runs/50486559976) completed successfully on Python 3.11 and 3.12. Version `0.1.0.dev2` changes the distribution label and the publication wording only. Scientific constants are unchanged. The PyPI project name is `clonophase`. It was unused on 2026-12-19, immediately before this version was packed.
 

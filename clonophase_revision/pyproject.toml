@@ -1,6 +1,6 @@
 # Historical target-environment record for the revision runner.
 # The public distribution is the repository-root project "clonophase"
-# (version 0.1.0.dev2). Do not pip-install this directory as a second project.
+# (version 0.1.0.dev3). Do not pip-install this directory as a second project.
 # The exact pins below were not the interpreter that wrote results/ tables.
 
 [build-system]

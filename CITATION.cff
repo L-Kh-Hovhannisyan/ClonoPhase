@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 title: ClonoPhase
 message: >-
-  If you use this software, please cite it using this metadata.
-  A peer-reviewed or preprint DOI is not yet assigned. Do not invent one.
+  If you use this software, please cite the Zenodo concept DOI
+  10.5281/zenodo.25417843. The version DOI 10.5281/zenodo.25417844
+  identifies release 0.1.0.dev2. A peer-reviewed paper DOI is not assigned.
 type: software
 authors:
   - family-names: Hovhannisyan
@@ -10,8 +11,17 @@ authors:
     affiliation: Armenian Bioinformatics Institute
     email: l.hovhannisyan.research@gmail.com
 repository-code: https://github.com/L-Kh-Hovhannisyan/ClonoPhase
-version: 0.1.0.dev2
+url: https://github.com/L-Kh-Hovhannisyan/ClonoPhase
+version: 0.1.0.dev3
 date-released: 2026-12-19
+doi: 10.5281/zenodo.25417843
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25417843
+    description: Zenodo concept DOI for the software
+  - type: doi
+    value: 10.5281/zenodo.25417844
+    description: Zenodo version DOI for release 0.1.0.dev2
 license: MIT
 keywords:
   - single-cell genomics
@@ -19,10 +29,11 @@ keywords:
   - allelic imbalance
   - clonal evolution
 abstract: >-
-  ClonoPhase compares genomic dosage, allelic balance, and transcription
-  in clonal populations, and distributes a tested reconstruction of the
-  historical V1 and V2 models and the proposed V3 model. It is not a
-  demonstrated superior copy-number caller.
+  Quantitative analysis of genomic dosage, allelic imbalance, and
+  transcriptional divergence in single-cell clonal populations. The
+  regional DNA–RNA estimator compares allele fractions and transcription
+  under fixed thresholds. It is not a demonstrated superior copy-number
+  caller.
 preferred-citation:
   type: software
   title: ClonoPhase
@@ -31,6 +42,7 @@ preferred-citation:
       given-names: Lilya
       affiliation: Armenian Bioinformatics Institute
   year: 2026
-  version: 0.1.0.dev2
+  version: 0.1.0.dev3
+  doi: 10.5281/zenodo.25417843
   license: MIT
-  url: https://github.com/L-Kh-Hovhannisyan/ClonoPhase
+  url: https://doi.org/10.5281/zenodo.25417843

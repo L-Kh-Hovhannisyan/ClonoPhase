@@ -5,7 +5,7 @@ from clonophase.provenance import provenance
 
 
 def test_package_imports_and_records_the_spec_version():
-    assert clonophase.__version__ == "0.1.0.dev2"
+    assert clonophase.__version__ == "0.1.0.dev3"
     assert clonophase.SPEC_VERSION == "0.1.2"
     record = provenance(4, "v3", init="reference")
     assert record["seed"] == 4

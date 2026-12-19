@@ -1,6 +1,6 @@
 # Implemented functions and known limitations
 
-This list describes the code in version `0.1.0.dev2`. It is not a performance claim. Private helpers that only serve a public function are omitted. `v2_printed` is specified in `SPEC.md` and has no implementation.
+This list describes the code in version `0.1.0.dev3`. It is not a performance claim. Private helpers that only serve a public function are omitted. `v2_printed` is specified in `SPEC.md` and has no implementation.
 
 ## `clonophase` — historical models
 
@@ -107,9 +107,9 @@ Scientific limits, unchanged by this release:
 Packaging and data limits:
 
 - Patient matrices, raw reads, GENCODE, and MSigDB files are not in the package. A fresh manuscript run needs the public deposits in `docs/REPRODUCTION.md`.
-- The distribution version `0.1.0.dev2`, specification `0.1.2`, and runner label `0.2.0` are different labels. Changing the distribution version did not retune a constant.
+- The distribution version `0.1.0.dev3`, specification `0.1.2`, and runner label `0.2.0` are different labels. Changing the distribution version did not retune a constant.
 - Regional tables were computed on Python 3.12.3 and NumPy 1.26.4. The old exact pins in `clonophase_revision/pyproject.toml` are a target-environment record.
 - GSE185269 public files do not restore a raw cell-barcode table. Mirrored BAF is not an input to `allele_fraction`.
 - SRA `SRP114962` was not finished as an independent biological replication. Partial counts from that attempt are excluded from the package.
-- No paper DOI exists yet. `CITATION.cff` cites the software only.
-- The source repository is public at <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. Tag `v0.1.0.dev1` is the first GitHub prerelease and is unchanged. Version `0.1.0.dev2` is the documentation release. The distribution name on PyPI is `clonophase`. The review that preceded the first tag remains in `RELEASE_READINESS.md`.
+- No paper DOI exists yet. `CITATION.cff` cites Zenodo concept DOI `10.5281/zenodo.25417843`. Version DOI `10.5281/zenodo.25417844` identifies release `0.1.0.dev2`.
+- The source repository is public at <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. Tags `v0.1.0.dev1` and `v0.1.0.dev2` are unchanged. Version `0.1.0.dev3` is the metadata release. The distribution name on PyPI is `clonophase`. The review that preceded the first tag remains in `RELEASE_READINESS.md`.

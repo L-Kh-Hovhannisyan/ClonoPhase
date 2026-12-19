@@ -2,7 +2,7 @@
 
 This note says where the public inputs live and which commands call the code in this repository. It does not rerun the manuscript. The package does not ship patient matrices, raw sequencing reads, GENCODE, or MSigDB files. Thresholds are the constants in `clonophase_revision`. Do not retune them to match a table.
 
-The working manuscript is the integrated article dated 19 December 2026. Its data-availability statement names the three public deposits below. A software DOI is not yet assigned.
+The working manuscript is the integrated article dated 19 December 2026. Its data-availability statement names the three public deposits below. The software concept DOI is [10.5281/zenodo.25417843](https://doi.org/10.5281/zenodo.25417843). The version DOI [10.5281/zenodo.25417844](https://doi.org/10.5281/zenodo.25417844) identifies package `0.1.0.dev2`. A peer-reviewed paper DOI is not assigned.
 
 ## Public inputs
 
@@ -29,7 +29,7 @@ Focus intervals in the example config are SA1035 chromosome 11 at 125–135.5 Mb
 
 ## Regional runner
 
-The public package name is `clonophase` version `0.1.0.dev2`. A manuscript reproduction uses a checkout and the editable install below, so the tests and examples stay next to the source.
+The public package name is `clonophase` version `0.1.0.dev3`. A manuscript reproduction uses a checkout and the editable install below, so the tests and examples stay next to the source.
 
 Install from the repository root:
 

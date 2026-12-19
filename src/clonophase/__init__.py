@@ -1,4 +1,4 @@
-"""Reconstruction of the historical V1 and V2 models and the proposed V3 model.
+"""Quantitative analysis of genomic dosage, allelic imbalance, and transcriptional divergence.
 
 The mathematical contract is ``SPEC.md``. This package does not claim a new
 method, and it does not wrap the 2024 XClone program. The same distribution

@@ -7,7 +7,7 @@ import clonophase_revision
 
 
 def test_distribution_and_runner_versions_stay_distinct():
-    assert clonophase.__version__ == "0.1.0.dev2"
+    assert clonophase.__version__ == "0.1.0.dev3"
     assert clonophase.SPEC_VERSION == "0.1.2"
     assert clonophase_revision.__version__ == "0.2.0"
 

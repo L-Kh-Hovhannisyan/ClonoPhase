@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.0.dev3 — 2026-12-19
+
+Metadata release. The distribution version is `0.1.0.dev3`. Specification `0.1.2` is unchanged. The regional runner's internal label stays `clonophase_revision.__version__ == "0.2.0"`. No threshold, seed, window rule, update, or archived result was changed. Tags `v0.1.0.dev1` and `v0.1.0.dev2` stay on their original commits.
+
+- The package summary is now "Quantitative analysis of genomic dosage, allelic imbalance, and transcriptional divergence in single-cell clonal populations." The same sentence is the GitHub and PyPI description.
+- The README introduction states the biological comparison, the regional DNA–RNA window analysis, allelic imbalance, clonal partitions, and the fixed reproduction path. Names of the historical fitted models remain in `SPEC.md`, `docs/IMPLEMENTED.md`, and the technical section of this README.
+- `CITATION.cff` records Zenodo concept DOI `10.5281/zenodo.25417843`. Version DOI `10.5281/zenodo.25417844` identifies release `0.1.0.dev2`.
+
 ## 0.1.0.dev2 — 2026-12-19
 
 Documentation release. The distribution version is `0.1.0.dev2`. Specification `0.1.2` is unchanged. The regional runner's internal label stays `clonophase_revision.__version__ == "0.2.0"`. No threshold, seed, window rule, update, or archived result was changed. Tag `v0.1.0.dev1` still points at the first public commit.
