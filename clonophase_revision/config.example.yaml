@@ -1,0 +1,44 @@
+# Copy to config.local.yaml and set paths on the machine that has the matrices.
+# The runner does not contain patient matrices and does not use a home-directory default.
+seed: 15011
+rank_seed: 181226
+assembly: GRCh37
+rna_matrix_root: /path/to/rna_matrices
+dna_dir: /path/to/scdna_data_availability
+sa604_allele: /path/to/SA604_snp_allele.csv
+sa604_total: /path/to/SA604_snp_total.csv
+gencode: /path/to/gencode.v19.annotation.gtf.gz
+evaluation_windows: /path/to/evaluation_windows.csv
+focus_windows: /path/to/focus_windows.csv
+clone_dir: /path/to/clone_tables
+fractions: /path/to/library_clone_fractions.csv
+hallmark: /path/to/msigdb_hallmark_2020.txt
+cell_summary: /path/to/cell_summary.json
+expression_tar: /path/to/scrna_data.tar.gz
+kim_ena: /path/to/ena_filereport.tsv
+models:
+  SA1035:
+    early: SA1035X6XB03216
+    late: SA1035X7XB03502
+    rna: npz
+    role: primary
+  SA609:
+    early: SA609X3XB01584
+    late: SA609X10XB02454
+    rna: npz
+    role: primary
+  SA604:
+    early: SA604X6XB01979
+    late: SA604X7XB02089
+    rna: allele_total_csv
+    role: primary
+  SA535:
+    early: SA535X5XB02895
+    late: SA535X6XB03099
+    rna: npz
+    role: qc_only
+focus:
+  - {model: SA1035, chr: 11, start: 125.0, end: 135.5}
+  - {model: SA1035, chr: 8, start: 70.0, end: 100.0}
+  - {model: SA609, chr: 12, start: 120.0, end: 130.0}
+  - {model: SA604, chr: 19, start: 10.0, end: 20.0}

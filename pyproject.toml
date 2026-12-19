@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clonophase"
+version = "0.1.0.dev1"
+description = "Regional DNA–RNA clonal comparisons and a reconstruction of the historical V1, V2, and proposed V3 models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Lilya Hovhannisyan", email = "l.hovhannisyan.research@gmail.com"}]
+keywords = ["clonophase", "copy-number", "allele-specific", "single-cell", "reconstruction"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
+Repository = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
+Changelog = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase/blob/main/CHANGELOG.md"
+
+[project.scripts]
+clonophase-11-3 = "clonophase.example_11_3:main"
+clonophase-revision = "clonophase_revision.run:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "clonophase_revision/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "clonophase_revision/tests"]
+pythonpath = ["src", "clonophase_revision/src"]
+addopts = "-q"

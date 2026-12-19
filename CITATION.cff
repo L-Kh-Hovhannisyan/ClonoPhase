@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: ClonoPhase
+message: >-
+  If you use this software, please cite it using this metadata.
+  A peer-reviewed or preprint DOI is not yet assigned. Do not invent one.
+type: software
+authors:
+  - family-names: Hovhannisyan
+    given-names: Lilya
+    affiliation: Armenian Bioinformatics Institute
+    email: l.hovhannisyan.research@gmail.com
+repository-code: https://github.com/L-Kh-Hovhannisyan/ClonoPhase
+version: 0.1.0.dev1
+date-released: 2026-12-19
+license: MIT
+keywords:
+  - single-cell genomics
+  - copy number
+  - allelic imbalance
+  - clonal evolution
+abstract: >-
+  ClonoPhase compares genomic dosage, allelic balance, and transcription
+  in clonal populations, and distributes a tested reconstruction of the
+  historical V1 and V2 models and the proposed V3 model. It is not a
+  demonstrated superior copy-number caller.
+preferred-citation:
+  type: software
+  title: ClonoPhase
+  authors:
+    - family-names: Hovhannisyan
+      given-names: Lilya
+      affiliation: Armenian Bioinformatics Institute
+  year: 2026
+  version: 0.1.0.dev1
+  license: MIT
+  url: https://github.com/L-Kh-Hovhannisyan/ClonoPhase

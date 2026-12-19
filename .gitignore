@@ -1,0 +1,54 @@
+# Python build and test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+venv/
+*.jsonl
+
+# Local machine configuration and revision-run outputs
+clonophase_revision/config.local.yaml
+clonophase_revision/results/
+**/config.used.yaml
+
+# Research trees, archives, and manuscripts. They stay on disk and are
+# not part of the public package.
+experiments/
+external_validation/
+low_memory_validation/
+ClonoPhase_*/
+*.zip
+*.pdf
+
+# Sequencing reads, alignments, variant panels, and third-party annotation
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.cram
+*.vcf
+*.vcf.gz
+*.gtf
+*.gtf.gz
+*.gff
+*.gff.gz
+*.npz
+*.h5
+*.h5ad
+*.loom
+msigdb*
+*hallmark*
+
+# Editor and environment files
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key

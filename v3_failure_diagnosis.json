@@ -1,0 +1,1237 @@
+{
+  "stage1_reference": {
+    "configuration_tv": 0.9385869284318676,
+    "unpermuted_configuration_tv": 0.9385869284318676,
+    "permutation": [
+      0,
+      1
+    ],
+    "cocustering_mae": 0.4535453755014475,
+    "elbo_minus_evidence": -2.8594489222738275,
+    "fit_objective": -53.90027932328008,
+    "enumerated_elbo": -53.900279323280074,
+    "n_iterations": 7,
+    "min_relative_increase": 8.351681962339886e-07,
+    "adjusted_rand_index": 0.0,
+    "q_pairs_by_simulator_label": {
+      "same_clone_mean": 0.9970592339040074,
+      "different_clone_mean": 0.9970592624477841,
+      "n_same_pairs": 6,
+      "n_different_pairs": 9
+    },
+    "init": "reference",
+    "seed": 3
+  },
+  "posterior": {
+    "entropy_nats": 4.263087494804262,
+    "max_atom": 0.014209936649716634,
+    "n_atoms_above_0_01": 70,
+    "uniform_entropy_nats": 6.931471805599453,
+    "simulator_configuration_mass": 0.028419873299433268,
+    "exact_pairs_by_simulator_label": {
+      "same_clone_mean": 0.5435138750988173,
+      "different_clone_mean": 0.5435138758154985,
+      "n_same_pairs": 6,
+      "n_different_pairs": 9
+    },
+    "n_configurations": 1024
+  },
+  "restarts": [
+    {
+      "configuration_tv": 0.9386199832715202,
+      "unpermuted_configuration_tv": 0.9386199832715202,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535659532004382,
+      "elbo_minus_evidence": -2.8594482244728,
+      "fit_objective": -53.90027862547908,
+      "enumerated_elbo": -53.90027862547905,
+      "n_iterations": 7,
+      "min_relative_increase": 2.8437844961917965e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970798118780566,
+        "different_clone_mean": 0.9970798399634025,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 0,
+      "fit_seed": 0
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 3,
+      "min_relative_increase": 4.1685665000361155e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 1,
+      "fit_seed": 1
+    },
+    {
+      "configuration_tv": 0.09056405440037427,
+      "unpermuted_configuration_tv": 0.09056405440037427,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882582,
+      "elbo_minus_evidence": -0.09493071164078515,
+      "fit_objective": -51.13576111264705,
+      "enumerated_elbo": -51.13576111264703,
+      "n_iterations": 3,
+      "min_relative_increase": 5.558088666714818e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.5000000000000001,
+        "different_clone_mean": 0.5000000000000002,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 2,
+      "fit_seed": 2
+    },
+    {
+      "configuration_tv": 0.9385869284318676,
+      "unpermuted_configuration_tv": 0.9385869284318676,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535453755014475,
+      "elbo_minus_evidence": -2.8594489222738275,
+      "fit_objective": -53.90027932328008,
+      "enumerated_elbo": -53.900279323280074,
+      "n_iterations": 7,
+      "min_relative_increase": 8.351681962339886e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970592339040074,
+        "different_clone_mean": 0.9970592624477841,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 3,
+      "fit_seed": 3
+    },
+    {
+      "configuration_tv": 0.9387145240488255,
+      "unpermuted_configuration_tv": 0.9387145240488255,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4536248606338553,
+      "elbo_minus_evidence": -2.8594483046091526,
+      "fit_objective": -53.900278705615435,
+      "enumerated_elbo": -53.9002787056154,
+      "n_iterations": 3,
+      "min_relative_increase": 3.741607441523585e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9971387200848226,
+        "different_clone_mean": 0.9971387468812538,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 4,
+      "fit_seed": 4
+    },
+    {
+      "configuration_tv": 0.9386306216691238,
+      "unpermuted_configuration_tv": 0.9386306216691238,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535725779752236,
+      "elbo_minus_evidence": -2.859448079233516,
+      "fit_objective": -53.90027848023982,
+      "enumerated_elbo": -53.90027848023976,
+      "n_iterations": 4,
+      "min_relative_increase": 1.6704755367991575e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970864367408524,
+        "different_clone_mean": 0.9970864646795143,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 5,
+      "fit_seed": 5
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 3,
+      "min_relative_increase": 4.1685665000361155e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 6,
+      "fit_seed": 6
+    },
+    {
+      "configuration_tv": 0.9386318772767446,
+      "unpermuted_configuration_tv": 0.9386318772767446,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535733599362437,
+      "elbo_minus_evidence": -2.8594480646518505,
+      "fit_objective": -53.900278465658054,
+      "enumerated_elbo": -53.9002784656581,
+      "n_iterations": 7,
+      "min_relative_increase": 1.5519306352169402e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970872187122435,
+        "different_clone_mean": 0.9970872466336205,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 7,
+      "fit_seed": 7
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 6,
+      "min_relative_increase": 2.7790443333574107e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 8,
+      "fit_seed": 8
+    },
+    {
+      "configuration_tv": 0.9385843619609752,
+      "unpermuted_configuration_tv": 0.9385843619609752,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.45354377819004205,
+      "elbo_minus_evidence": -2.8594489919882946,
+      "fit_objective": -53.900279392994506,
+      "enumerated_elbo": -53.90027939299454,
+      "n_iterations": 7,
+      "min_relative_increase": 8.893083765754446e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970576365711444,
+        "different_clone_mean": 0.9970576651506838,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 9,
+      "fit_seed": 9
+    },
+    {
+      "configuration_tv": 0.9386475430978802,
+      "unpermuted_configuration_tv": 0.9386475430978802,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535831173770848,
+      "elbo_minus_evidence": -2.859447928286208,
+      "fit_objective": -53.90027832929245,
+      "enumerated_elbo": -53.900278329292455,
+      "n_iterations": 4,
+      "min_relative_increase": 4.345113305815467e-08,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970969762821831,
+        "different_clone_mean": 0.9970970039883957,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 10,
+      "fit_seed": 10
+    },
+    {
+      "configuration_tv": 0.09056405440037454,
+      "unpermuted_configuration_tv": 0.09056405440037454,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882568,
+      "elbo_minus_evidence": -0.09493071164082068,
+      "fit_objective": -51.13576111264707,
+      "enumerated_elbo": -51.13576111264707,
+      "n_iterations": 4,
+      "min_relative_increase": 4.029614283368228e-15,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.5000000000000003,
+        "different_clone_mean": 0.5000000000000003,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 11,
+      "fit_seed": 11
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 3,
+      "min_relative_increase": 1.3895221666787056e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 12,
+      "fit_seed": 12
+    },
+    {
+      "configuration_tv": 0.9386272585234313,
+      "unpermuted_configuration_tv": 0.9386272585234313,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535704835601198,
+      "elbo_minus_evidence": -2.8594481209557188,
+      "fit_objective": -53.90027852196198,
+      "enumerated_elbo": -53.900278521961965,
+      "n_iterations": 9,
+      "min_relative_increase": 2.0088522960274756e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970843422979528,
+        "different_clone_mean": 0.9970843702829413,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 13,
+      "fit_seed": 13
+    },
+    {
+      "configuration_tv": 0.9386047806280625,
+      "unpermuted_configuration_tv": 0.9386047806280625,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535564878815318,
+      "elbo_minus_evidence": -2.8594484991968443,
+      "fit_objective": -53.900278900203006,
+      "enumerated_elbo": -53.90027890020309,
+      "n_iterations": 6,
+      "min_relative_increase": 5.033988439010201e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970703464329457,
+        "different_clone_mean": 0.9970703747286327,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 14,
+      "fit_seed": 14
+    },
+    {
+      "configuration_tv": 0.9386454140118581,
+      "unpermuted_configuration_tv": 0.9386454140118581,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.45358179115196706,
+      "elbo_minus_evidence": -2.859447941857958,
+      "fit_objective": -53.90027834286419,
+      "enumerated_elbo": -53.900278342864205,
+      "n_iterations": 4,
+      "min_relative_increase": 5.4659703538719985e-08,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970956500395545,
+        "different_clone_mean": 0.9970956777749522,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 15,
+      "fit_seed": 15
+    },
+    {
+      "configuration_tv": 0.9386928026291365,
+      "unpermuted_configuration_tv": 0.9386928026291365,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4536113192995755,
+      "elbo_minus_evidence": -2.8594480111803833,
+      "fit_objective": -53.90027841218659,
+      "enumerated_elbo": -53.90027841218663,
+      "n_iterations": 3,
+      "min_relative_increase": 1.1611120124955943e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9971251785745213,
+        "different_clone_mean": 0.9971252056643216,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 16,
+      "fit_seed": 16
+    },
+    {
+      "configuration_tv": 0.938624209040663,
+      "unpermuted_configuration_tv": 0.938624209040663,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.45356858456559285,
+      "elbo_minus_evidence": -2.859448162138982,
+      "fit_objective": -53.90027856314523,
+      "enumerated_elbo": -53.90027856314523,
+      "n_iterations": 5,
+      "min_relative_increase": 2.3417666552913727e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970824432782006,
+        "different_clone_mean": 0.9970824713052308,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 17,
+      "fit_seed": 17
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 4,
+      "min_relative_increase": 2.7790443333574107e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 18,
+      "fit_seed": 18
+    },
+    {
+      "configuration_tv": 0.0905640544003736,
+      "unpermuted_configuration_tv": 0.0905640544003736,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.04351387552882606,
+      "elbo_minus_evidence": -0.0949307116407141,
+      "fit_objective": -51.13576111264704,
+      "enumerated_elbo": -51.13576111264696,
+      "n_iterations": 3,
+      "min_relative_increase": 1.3895221666787056e-16,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.49999999999999994,
+        "different_clone_mean": 0.4999999999999999,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 19,
+      "fit_seed": 19
+    },
+    {
+      "configuration_tv": 0.0905640544003743,
+      "unpermuted_configuration_tv": 0.0905640544003743,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.043513875528825754,
+      "elbo_minus_evidence": -0.09493071164079225,
+      "fit_objective": -51.13576111264705,
+      "enumerated_elbo": -51.13576111264704,
+      "n_iterations": 3,
+      "min_relative_increase": 3.136094307164605e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.5000000000000002,
+        "different_clone_mean": 0.5000000000000002,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 20,
+      "fit_seed": 20
+    },
+    {
+      "configuration_tv": 0.9387001090105862,
+      "unpermuted_configuration_tv": 0.9387001090105862,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4536158736992466,
+      "elbo_minus_evidence": -2.8594480914234737,
+      "fit_objective": -53.90027849242978,
+      "enumerated_elbo": -53.90027849242972,
+      "n_iterations": 3,
+      "min_relative_increase": 1.8630695943986568e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9971297330331265,
+        "different_clone_mean": 0.9971297600247032,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 21,
+      "fit_seed": 21
+    },
+    {
+      "configuration_tv": 0.9386370766907163,
+      "unpermuted_configuration_tv": 0.9386370766907163,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535765981479711,
+      "elbo_minus_evidence": -2.85944801003253,
+      "fit_objective": -53.900278411038805,
+      "enumerated_elbo": -53.90027841103878,
+      "n_iterations": 5,
+      "min_relative_increase": 1.1064487267426304e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970904569668795,
+        "different_clone_mean": 0.997090484816742,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 22,
+      "fit_seed": 22
+    },
+    {
+      "configuration_tv": 0.9386030467220057,
+      "unpermuted_configuration_tv": 0.9386030467220057,
+      "permutation": [
+        0,
+        1
+      ],
+      "cocustering_mae": 0.4535554084624367,
+      "elbo_minus_evidence": -2.8594485355377373,
+      "fit_objective": -53.90027893654392,
+      "enumerated_elbo": -53.900278936543984,
+      "n_iterations": 7,
+      "min_relative_increase": 5.321360370155764e-07,
+      "adjusted_rand_index": 0.0,
+      "q_pairs_by_simulator_label": {
+        "same_clone_mean": 0.9970692669994237,
+        "different_clone_mean": 0.9970692953191551,
+        "n_same_pairs": 6,
+        "n_different_pairs": 9
+      },
+      "init": "reference",
+      "seed": 23,
+      "fit_seed": 23
+    }
+  ],
+  "truth_initialization": {
+    "configuration_tv": 0.0905640544003736,
+    "unpermuted_configuration_tv": 0.0905640544003736,
+    "permutation": [
+      0,
+      1
+    ],
+    "cocustering_mae": 0.04351387552882606,
+    "elbo_minus_evidence": -0.0949307116407141,
+    "fit_objective": -51.13576111264704,
+    "enumerated_elbo": -51.13576111264696,
+    "n_iterations": 2,
+    "min_relative_increase": 0.0,
+    "adjusted_rand_index": 0.0,
+    "q_pairs_by_simulator_label": {
+      "same_clone_mean": 0.49999999999999994,
+      "different_clone_mean": 0.4999999999999999,
+      "n_same_pairs": 6,
+      "n_different_pairs": 9
+    },
+    "init": "checkpoint",
+    "seed": 0
+  },
+  "symmetric_initialization": {
+    "configuration_tv": 0.0905640544003736,
+    "cocustering_mae": 0.04351387552882606,
+    "adjusted_rand_index": 0.0,
+    "n_iterations": 2
+  },
+  "signal": [
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 0,
+      "both_clones_present": true,
+      "cocustering_mae": 0.1664633063127294,
+      "configuration_tv": 0.7053213416252633,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -1.2426819065259451,
+      "simulator_configuration_mass": 0.36384228654420636,
+      "entropy_nats": 3.5926223533337165,
+      "exact_same_clone_mean": 0.7655296615906858,
+      "exact_different_clone_mean": 0.3361898213143325
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 1,
+      "both_clones_present": true,
+      "cocustering_mae": 0.002235961462882069,
+      "configuration_tv": 0.5031015105429999,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6993341384719187,
+      "simulator_configuration_mass": 0.9799889464685636,
+      "entropy_nats": 0.8201418325603467,
+      "exact_same_clone_mean": 0.9970199195828088,
+      "exact_different_clone_mean": 0.002050762190264413
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 2,
+      "both_clones_present": true,
+      "cocustering_mae": 0.3069705987915821,
+      "configuration_tv": 0.9461266587327878,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -3.135764095638841,
+      "simulator_configuration_mass": 0.43957230701171435,
+      "entropy_nats": 3.0470115289128588,
+      "exact_same_clone_mean": 0.8132425128785158,
+      "exact_different_clone_mean": 0.19721055081691122
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 3,
+      "both_clones_present": true,
+      "cocustering_mae": 0.07331419399781353,
+      "configuration_tv": 0.2290952031564899,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -0.258565269751621,
+      "simulator_configuration_mass": 0.023935354409177507,
+      "entropy_nats": 4.372946465362354,
+      "exact_same_clone_mean": 0.5590877200825478,
+      "exact_different_clone_mean": 0.5598696779360021
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 4,
+      "both_clones_present": true,
+      "cocustering_mae": 0.04484605485378149,
+      "configuration_tv": 0.106406765839129,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -0.1120108873986041,
+      "simulator_configuration_mass": 0.02789401888975038,
+      "entropy_nats": 4.340427711774308,
+      "exact_same_clone_mean": 0.5448576691751174,
+      "exact_different_clone_mean": 0.5448383119743229
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 5,
+      "both_clones_present": true,
+      "cocustering_mae": 0.4327341198716217,
+      "configuration_tv": 0.9935951925401323,
+      "adjusted_rand_index": 0.32432432432432434,
+      "elbo_minus_evidence": -5.078928587938272,
+      "simulator_configuration_mass": 0.7971020320159931,
+      "entropy_nats": 1.6335774744137033,
+      "exact_same_clone_mean": 0.9286305783809675,
+      "exact_different_clone_mean": 0.06367528117105012
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 6,
+      "both_clones_present": true,
+      "cocustering_mae": 0.013497528041037477,
+      "configuration_tv": 0.5144338126220824,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.7224397812983696,
+      "simulator_configuration_mass": 0.5666997916757017,
+      "entropy_nats": 2.422855165116416,
+      "exact_same_clone_mean": 0.8131167950538539,
+      "exact_different_clone_mean": 0.15087978972288968
+    },
+    {
+      "allele_depth": 5,
+      "mu0": 2.0,
+      "data_seed": 7,
+      "both_clones_present": true,
+      "cocustering_mae": 0.006809424422683937,
+      "configuration_tv": 0.5152613373156457,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.7406397366912252,
+      "simulator_configuration_mass": 0.5361203758197746,
+      "entropy_nats": 2.5957526437831753,
+      "exact_same_clone_mean": 0.8231764118523472,
+      "exact_different_clone_mean": 0.10321846261952876
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 0,
+      "both_clones_present": true,
+      "cocustering_mae": 0.006345859886845954,
+      "configuration_tv": 0.5064629814171133,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.7060737908077996,
+      "simulator_configuration_mass": 0.9460492105590836,
+      "entropy_nats": 1.0113002638076973,
+      "exact_same_clone_mean": 0.9882810098543287,
+      "exact_different_clone_mean": 0.027351824785025448
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 1,
+      "both_clones_present": true,
+      "cocustering_mae": 5.440572743733283e-05,
+      "configuration_tv": 0.5000796776806364,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6933065478072464,
+      "simulator_configuration_mass": 0.9997510834268994,
+      "entropy_nats": 0.6956991740799741,
+      "exact_same_clone_mean": 0.9999304567791275,
+      "exact_different_clone_mean": 4.1692468178894e-05
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 2,
+      "both_clones_present": true,
+      "cocustering_mae": 0.00021872000111399306,
+      "configuration_tv": 0.5002409447646206,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6937115957665156,
+      "simulator_configuration_mass": 0.9341065113652101,
+      "entropy_nats": 1.022229120623253,
+      "exact_same_clone_mean": 0.9781175059485667,
+      "exact_different_clone_mean": 0.02227765613483408
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 3,
+      "both_clones_present": true,
+      "cocustering_mae": 0.20270984385843913,
+      "configuration_tv": 0.7044667496594321,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -1.2179589887167666,
+      "simulator_configuration_mass": 0.012407996541517608,
+      "entropy_nats": 2.9753627245989316,
+      "exact_same_clone_mean": 0.6122324167963921,
+      "exact_different_clone_mean": 0.6126401220445108
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 4,
+      "both_clones_present": true,
+      "cocustering_mae": 0.04305778577649201,
+      "configuration_tv": 0.08724693083079393,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -0.0912894429696749,
+      "simulator_configuration_mass": 0.028523506612717135,
+      "entropy_nats": 4.258319496266614,
+      "exact_same_clone_mean": 0.5430577830677277,
+      "exact_different_clone_mean": 0.5430577875823349
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 5,
+      "both_clones_present": true,
+      "cocustering_mae": 5.935060932486439e-06,
+      "configuration_tv": 0.5000088892460293,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931643366945792,
+      "simulator_configuration_mass": 0.999046880681533,
+      "entropy_nats": 0.7019353242494863,
+      "exact_same_clone_mean": 0.9999421820288646,
+      "exact_different_clone_mean": 0.00019490543588049944
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 6,
+      "both_clones_present": true,
+      "cocustering_mae": 8.838770422641209e-07,
+      "configuration_tv": 0.500000877808868,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931489261440547,
+      "simulator_configuration_mass": 0.9295141086671508,
+      "entropy_nats": 1.0583644050639687,
+      "exact_same_clone_mean": 0.9710294535668529,
+      "exact_different_clone_mean": 0.019409117200355288
+    },
+    {
+      "allele_depth": 10,
+      "mu0": 5.0,
+      "data_seed": 7,
+      "both_clones_present": true,
+      "cocustering_mae": 0.0023241584239634895,
+      "configuration_tv": 0.5000101131757485,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.7032856692688441,
+      "simulator_configuration_mass": 0.8641986397992073,
+      "entropy_nats": 1.332673023355689,
+      "exact_same_clone_mean": 0.9575361020120428,
+      "exact_different_clone_mean": 0.02167940245951152
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 0,
+      "both_clones_present": true,
+      "cocustering_mae": 6.965233106511678e-06,
+      "configuration_tv": 0.5000067813983409,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931607398213941,
+      "simulator_configuration_mass": 0.9986940039700111,
+      "entropy_nats": 0.7041304590615205,
+      "exact_same_clone_mean": 0.9998089889387755,
+      "exact_different_clone_mean": 0.0006535883899397401
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 1,
+      "both_clones_present": true,
+      "cocustering_mae": 2.3752254612446307e-11,
+      "configuration_tv": 0.5000000000356143,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.693147180631172,
+      "simulator_configuration_mass": 0.9999999893260476,
+      "entropy_nats": 0.6931473876209714,
+      "exact_same_clone_mean": 0.9999999999693522,
+      "exact_different_clone_mean": 1.788503501507989e-11
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 2,
+      "both_clones_present": true,
+      "cocustering_mae": 1.195468690719396e-10,
+      "configuration_tv": 0.500000000127965,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471808256617,
+      "simulator_configuration_mass": 0.9994117843556464,
+      "entropy_nats": 0.698641745943251,
+      "exact_same_clone_mean": 0.9998039288571637,
+      "exact_different_clone_mean": 0.00019610161462310308
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 3,
+      "both_clones_present": true,
+      "cocustering_mae": 0.4535659532004382,
+      "configuration_tv": 0.9386199832715202,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.8594482244728,
+      "simulator_configuration_mass": 0.028419873299433268,
+      "entropy_nats": 4.263087494804262,
+      "exact_same_clone_mean": 0.5435138750988173,
+      "exact_different_clone_mean": 0.5435138758154985
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 4,
+      "both_clones_present": true,
+      "cocustering_mae": 0.4571360683474287,
+      "configuration_tv": 0.9428554763418318,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.862228658509828,
+      "simulator_configuration_mass": 0.028570425543187016,
+      "entropy_nats": 4.248824878888671,
+      "exact_same_clone_mean": 0.5428614857284949,
+      "exact_different_clone_mean": 0.5428614859944128
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 5,
+      "both_clones_present": true,
+      "cocustering_mae": 1.0018328473167007e-10,
+      "configuration_tv": 0.5000000001508003,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471808602012,
+      "simulator_configuration_mass": 0.9999989793164022,
+      "entropy_nats": 0.6931631581796656,
+      "exact_same_clone_mean": 0.9999999571294104,
+      "exact_different_clone_mean": 1.5004626407501326e-07
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 6,
+      "both_clones_present": true,
+      "cocustering_mae": 9.966265099795267e-14,
+      "configuration_tv": 0.5000000000000857,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805600538,
+      "simulator_configuration_mass": 0.999115403294192,
+      "entropy_nats": 0.7013467217719758,
+      "exact_same_clone_mean": 0.9996209553976058,
+      "exact_different_clone_mean": 0.00022130837583839204
+    },
+    {
+      "allele_depth": 20,
+      "mu0": 10.0,
+      "data_seed": 7,
+      "both_clones_present": true,
+      "cocustering_mae": 2.0329557397605872e-06,
+      "configuration_tv": 0.5000000000085543,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931533141683559,
+      "simulator_configuration_mass": 0.9982131897833695,
+      "entropy_nats": 0.709078270190258,
+      "exact_same_clone_mean": 0.9995898884791528,
+      "exact_different_clone_mean": 0.0002050972324875667
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 0,
+      "both_clones_present": true,
+      "cocustering_mae": 4.764682296020586e-13,
+      "configuration_tv": 0.500000000000465,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805608282,
+      "simulator_configuration_mass": 0.9999996668184007,
+      "entropy_nats": 0.6931527133897288,
+      "exact_same_clone_mean": 0.9999999524023279,
+      "exact_different_clone_mean": 1.665908409253737e-07
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 1,
+      "both_clones_present": true,
+      "cocustering_mae": 1.4012577309751337e-15,
+      "configuration_tv": 0.5000000000000002,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599898,
+      "simulator_configuration_mass": 0.9999999999949675,
+      "entropy_nats": 0.6931471806958213,
+      "exact_same_clone_mean": 0.9999999999999971,
+      "exact_different_clone_mean": 4.456349902263458e-18
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 2,
+      "both_clones_present": true,
+      "cocustering_mae": 1.1626585824607403e-15,
+      "configuration_tv": 0.5000000000000001,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599756,
+      "simulator_configuration_mass": 0.9999997509601436,
+      "entropy_nats": 0.6931514347503913,
+      "exact_same_clone_mean": 0.9999999169867128,
+      "exact_different_clone_mean": 8.301328968571803e-08
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 3,
+      "both_clones_present": true,
+      "cocustering_mae": 0.4571427959455371,
+      "configuration_tv": 0.9428571570778007,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.8622012581385476,
+      "simulator_configuration_mass": 0.028571416888078887,
+      "entropy_nats": 4.24850025684308,
+      "exact_same_clone_mean": 0.5428571934849714,
+      "exact_different_clone_mean": 0.5428571934849721
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 4,
+      "both_clones_present": true,
+      "cocustering_mae": 0.4571428493707532,
+      "configuration_tv": 0.9428571464418763,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.8622009436907447,
+      "simulator_configuration_mass": 0.02857142677814647,
+      "entropy_nats": 4.248496177674782,
+      "exact_same_clone_mean": 0.5428571506280261,
+      "exact_different_clone_mean": 0.5428571506280266
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 5,
+      "both_clones_present": true,
+      "cocustering_mae": 1.7245468707522423e-15,
+      "configuration_tv": 0.4999999999999998,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599045,
+      "simulator_configuration_mass": 0.9999999999999839,
+      "entropy_nats": 0.6931471805606186,
+      "exact_same_clone_mean": 1.000000000000002,
+      "exact_different_clone_mean": 5.435192340868045e-15
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 6,
+      "both_clones_present": true,
+      "cocustering_mae": 2.953193535788166e-15,
+      "configuration_tv": 0.49999999999999956,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805598903,
+      "simulator_configuration_mass": 0.9999997576135788,
+      "entropy_nats": 0.693151398211313,
+      "exact_same_clone_mean": 0.9999998961201062,
+      "exact_different_clone_mean": 6.059661182821193e-08
+    },
+    {
+      "allele_depth": 40,
+      "mu0": 20.0,
+      "data_seed": 7,
+      "both_clones_present": true,
+      "cocustering_mae": 1.0864644995185547e-13,
+      "configuration_tv": 0.5000000000000002,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805602882,
+      "simulator_configuration_mass": 0.9999995321491976,
+      "entropy_nats": 0.6931552774023495,
+      "exact_same_clone_mean": 0.9999998346215762,
+      "exact_different_clone_mean": 8.268921798048577e-08
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 0,
+      "both_clones_present": true,
+      "cocustering_mae": 1.8281672477493427e-15,
+      "configuration_tv": 0.5000000000000002,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599614,
+      "simulator_configuration_mass": 0.9999999999982075,
+      "entropy_nats": 0.6931471806104759,
+      "exact_same_clone_mean": 0.9999999999997472,
+      "exact_different_clone_mean": 8.981533534456688e-13
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 1,
+      "both_clones_present": true,
+      "cocustering_mae": 8.807769328692909e-16,
+      "configuration_tv": 0.5,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599472,
+      "simulator_configuration_mass": 0.9999999999999981,
+      "entropy_nats": 0.6931471805599458,
+      "exact_same_clone_mean": 0.9999999999999981,
+      "exact_different_clone_mean": 2.4858568218011455e-35
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 2,
+      "both_clones_present": true,
+      "cocustering_mae": 7.253457094225307e-16,
+      "configuration_tv": 0.5,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599472,
+      "simulator_configuration_mass": 0.9999999999985628,
+      "entropy_nats": 0.6931471806011223,
+      "exact_same_clone_mean": 0.9999999999995198,
+      "exact_different_clone_mean": 4.784504180252111e-13
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 3,
+      "both_clones_present": true,
+      "cocustering_mae": 0.457142857142854,
+      "configuration_tv": 0.9428571428571448,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.8622008809294783,
+      "simulator_configuration_mass": 0.028571428571428182,
+      "entropy_nats": 4.248495242049843,
+      "exact_same_clone_mean": 0.5428571428571459,
+      "exact_different_clone_mean": 0.5428571428571459
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 4,
+      "both_clones_present": true,
+      "cocustering_mae": 0.45714285714285585,
+      "configuration_tv": 0.9428571428571436,
+      "adjusted_rand_index": 0.0,
+      "elbo_minus_evidence": -2.8622008809294783,
+      "simulator_configuration_mass": 0.028571428571428182,
+      "entropy_nats": 4.248495242049766,
+      "exact_same_clone_mean": 0.5428571428571441,
+      "exact_different_clone_mean": 0.5428571428571443
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 5,
+      "both_clones_present": true,
+      "cocustering_mae": 8.807769328692909e-16,
+      "configuration_tv": 0.5,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599472,
+      "simulator_configuration_mass": 0.9999999999999981,
+      "entropy_nats": 0.6931471805599458,
+      "exact_same_clone_mean": 0.9999999999999981,
+      "exact_different_clone_mean": 8.067262108851371e-26
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 6,
+      "both_clones_present": true,
+      "cocustering_mae": 3.1900408240896532e-15,
+      "configuration_tv": 0.5000000000000003,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.693147180560004,
+      "simulator_configuration_mass": 0.9999999999999697,
+      "entropy_nats": 0.6931471805607421,
+      "exact_same_clone_mean": 0.9999999999999832,
+      "exact_different_clone_mean": 5.926973234704609e-15
+    },
+    {
+      "allele_depth": 80,
+      "mu0": 40.0,
+      "data_seed": 7,
+      "both_clones_present": true,
+      "cocustering_mae": 1.8355687340473962e-15,
+      "configuration_tv": 0.49999999999999994,
+      "adjusted_rand_index": 1.0,
+      "elbo_minus_evidence": -0.6931471805599401,
+      "simulator_configuration_mass": 0.9999999999999484,
+      "entropy_nats": 0.693147180561571,
+      "exact_same_clone_mean": 0.9999999999999796,
+      "exact_different_clone_mean": 8.798261567328933e-15
+    }
+  ],
+  "wrong_dispersion_on_seed3": {
+    "configuration_tv": 0.9374505328723194,
+    "unpermuted_configuration_tv": 0.9374505328723194,
+    "permutation": [
+      0,
+      1
+    ],
+    "cocustering_mae": 0.4525995578863334,
+    "elbo_minus_evidence": -2.8598440367584317,
+    "fit_objective": -66.92072232339821,
+    "enumerated_elbo": -53.90067443776468,
+    "n_iterations": 9,
+    "min_relative_increase": 6.739118754962071e-08,
+    "adjusted_rand_index": 0.0,
+    "q_pairs_by_simulator_label": {
+      "same_clone_mean": 0.9961134123005234,
+      "different_clone_mean": 0.9961134474915835,
+      "n_same_pairs": 6,
+      "n_different_pairs": 9
+    },
+    "init": "reference",
+    "seed": 3
+  },
+  "v3_fit_on_v2_multinomial_seed3": {
+    "adjusted_rand_index": 0.0,
+    "n_iterations": 3,
+    "fit_objective": -83.59553442384767,
+    "note": "V2 data are not enumerated under the V3 likelihood here. ARI is against simulator labels only."
+  }
+}
