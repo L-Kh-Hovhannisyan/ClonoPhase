@@ -10,7 +10,7 @@ authors:
     affiliation: Armenian Bioinformatics Institute
     email: l.hovhannisyan.research@gmail.com
 repository-code: https://github.com/L-Kh-Hovhannisyan/ClonoPhase
-version: 0.1.0.dev1
+version: 0.1.0.dev2
 date-released: 2026-12-19
 license: MIT
 keywords:
@@ -31,6 +31,6 @@ preferred-citation:
       given-names: Lilya
       affiliation: Armenian Bioinformatics Institute
   year: 2026
-  version: 0.1.0.dev1
+  version: 0.1.0.dev2
   license: MIT
   url: https://github.com/L-Kh-Hovhannisyan/ClonoPhase

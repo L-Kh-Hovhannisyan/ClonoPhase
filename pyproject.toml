@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clonophase"
-version = "0.1.0.dev1"
+version = "0.1.0.dev2"
 description = "Regional DNA–RNA clonal comparisons and a reconstruction of the historical V1, V2, and proposed V3 models."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -38,6 +38,7 @@ test = ["pytest>=7"]
 Homepage = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
 Repository = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase"
 Changelog = "https://github.com/L-Kh-Hovhannisyan/ClonoPhase/blob/main/CHANGELOG.md"
+PyPI = "https://pypi.org/project/clonophase/"
 
 [project.scripts]
 clonophase-11-3 = "clonophase.example_11_3:main"

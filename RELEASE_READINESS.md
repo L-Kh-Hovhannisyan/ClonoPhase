@@ -1,8 +1,14 @@
 # Release readiness
 
+## Current status (`0.1.0.dev2`)
+
+The review below was written before tag `v0.1.0.dev1`. That tag still points at commit `82df6a0c00b523d2bd8d7ccc8f029adae28146d7`. The repository is public: <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. The first prerelease is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase/releases/tag/v0.1.0.dev1>. GitHub Actions run [50486559976](https://github.com/L-Kh-Hovhannisyan/ClonoPhase/actions/runs/50486559976) completed successfully on Python 3.11 and 3.12. Version `0.1.0.dev2` changes the distribution label and the publication wording only. Scientific constants are unchanged. The PyPI project name is `clonophase`. It was unused on 2026-12-19, immediately before this version was packed.
+
+## Review written before tag `v0.1.0.dev1`
+
 Date: 2026-12-19. Distribution: ClonoPhase `0.1.0.dev1`. Author: Lilya Hovhannisyan, Armenian Bioinformatics Institute. License: MIT, for the author code. Intended repository: <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>.
 
-The package is ready for the author to review. It has not been initialized as a git repository, and it has not been published.
+The sentences in this section describe that review. They are not the status of version `0.1.0.dev2`. At the time of the review, the package was ready for the author to inspect. It had not been initialized as a git repository, and it had not been published.
 
 ## Result of the checks
 

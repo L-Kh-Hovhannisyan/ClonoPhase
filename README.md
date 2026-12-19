@@ -1,12 +1,12 @@
 # ClonoPhase
 
-ClonoPhase compares genomic dosage, allelic balance, and transcription in clonal populations. Version `0.1.0.dev1` is the first public development release of the author code. The author is Lilya Hovhannisyan, Armenian Bioinformatics Institute. The license is the MIT License. The intended repository is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. This tree has not been published.
+ClonoPhase compares genomic dosage, allelic balance, and transcription in clonal populations. Version `0.1.0.dev2` is a documentation release of the author code. The author is Lilya Hovhannisyan, Armenian Bioinformatics Institute. The license is the MIT License. The source repository is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. Tag `v0.1.0.dev1` remains the first public GitHub prerelease. This version corrects that publication status. The distribution name on PyPI is `clonophase`.
 
 The distribution installs two importable packages. Their versions answer different questions.
 
 | Name | Version in this release | Role |
 | --- | --- | --- |
-| `clonophase` | `0.1.0.dev1` | Distribution version. Reconstruction of historical V1 and V2 and the proposed V3 model. |
+| `clonophase` | `0.1.0.dev2` | Distribution version. Reconstruction of historical V1 and V2 and the proposed V3 model. |
 | `clonophase.SPEC_VERSION` | `0.1.2` | Mathematical specification. Unchanged by this packaging release. |
 | `clonophase_revision` | `0.2.0` | Internal label of the regional DNA–RNA estimator. Not a second public version number. |
 
@@ -17,6 +17,14 @@ A list of implemented functions and known limits is in `docs/IMPLEMENTED.md`. Ho
 ## Install
 
 The reference path is CPU NumPy float64. No GPU is required. The install does not download a genome, a sequencing run, or a patient matrix.
+
+From PyPI, this developmental release needs the pre-release flag:
+
+```bash
+python -m pip install --pre clonophase==0.1.0.dev2
+```
+
+From a checkout of the repository:
 
 ```bash
 python -m pip install -e ".[test]"

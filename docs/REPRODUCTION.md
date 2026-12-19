@@ -29,6 +29,8 @@ Focus intervals in the example config are SA1035 chromosome 11 at 125–135.5 Mb
 
 ## Regional runner
 
+The public package name is `clonophase` version `0.1.0.dev2`. A manuscript reproduction uses a checkout and the editable install below, so the tests and examples stay next to the source.
+
 Install from the repository root:
 
 ```bash

@@ -1,6 +1,6 @@
 # ClonoPhase revision runner
 
-The public install is the repository-root project `clonophase` version `0.1.0.dev1` (MIT). This directory is the regional estimator. Its internal label stays `0.2.0`. Install from the repository root with `python -m pip install -e ".[test]"`. Do not install this directory as a separate project. `config.example.yaml` is the path template. `config.local.yaml` is a machine file and is not part of the public distribution.
+The public install is the repository-root project `clonophase` version `0.1.0.dev2` (MIT). This directory is the regional estimator. Its internal label stays `0.2.0`. Install from the repository root with `python -m pip install -e ".[test]"`. Do not install this directory as a separate project. `config.example.yaml` is the path template. `config.local.yaml` is a machine file and is not part of the public distribution.
 
 Переносимый расчёт для проверки текущей статьи. Скрипт не изменяет исходные матрицы, не выбирает пороги по результатам и не публикует данные.
 

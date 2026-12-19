@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.0.dev2 — 2026-12-19
+
+Documentation release. The distribution version is `0.1.0.dev2`. Specification `0.1.2` is unchanged. The regional runner's internal label stays `clonophase_revision.__version__ == "0.2.0"`. No threshold, seed, window rule, update, or archived result was changed. Tag `v0.1.0.dev1` still points at the first public commit.
+
+- The README no longer says that this tree has not been published. The public repository is <https://github.com/L-Kh-Hovhannisyan/ClonoPhase>. Tag `v0.1.0.dev1` is the first GitHub prerelease.
+- `docs/IMPLEMENTED.md` and `RELEASE_READINESS.md` separate that earlier review from the current publication status.
+- The PyPI project name is `clonophase`. This developmental release is installed with `python -m pip install --pre clonophase==0.1.0.dev2`.
+
 ## 0.1.0.dev1 — 2026-12-19
 
 Public packaging release. The distribution version is `0.1.0.dev1`. Specification `0.1.2` is unchanged. The regional runner's internal label stays `clonophase_revision.__version__ == "0.2.0"`. No threshold, seed, window rule, or update was retuned. Archived numerical results were not recomputed.
